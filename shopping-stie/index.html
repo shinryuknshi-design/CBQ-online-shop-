@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CBQ School Supplies</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+
+    <header>
+        <div class="nav-left">
+            <h1>🛒 CBQ Online Shop</h1>
+    
+            <!-- MOBILE MENU BUTTON -->
+            <button id="menu-btn" class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    
+        <nav class="nav-right" id="mobile-nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Contact</a></li>
+                <li>
+                    <button id="cart-btn">
+                        🛒 Cart (<span id="cart-count">0</span>)
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+      
+    
+
+<main>
+    <section id="products" class="product-grid">
+        <!-- Products will be injected here -->
+    </section>
+</main>
+
+<!-- Cart Modal -->
+<!-- Cart Modal -->
+<div id="cart-modal" class="modal hidden">
+    <div class="modal-content large">
+
+<!-- CART VIEW -->
+<div id="cart-view">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    
+    <!-- TOTAL -->
+    <p id="cart-total">Total: ₱0.00</p>
+
+    <button id="checkout-btn" class="primary">Checkout</button>
+    <button class="close-btn" id="close-cart">&times;</button>
+
+</div>
+
+
+        <!-- CHECKOUT FORM -->
+        <div id="checkout-view" class="hidden">
+            <h2>Checkout</h2>
+
+            <input type="text" id="cust-name" placeholder="Full Name">
+            <input type="text" id="cust-address" placeholder="Address">
+            <input type="text" id="cust-number" placeholder="Phone Number">
+
+            <button id="done-btn" class="primary">Done</button>
+        </div>
+
+        <!-- LOADING -->
+        <div id="loading-view" class="hidden">
+            <div class="loader"></div>
+            <p>Processing your order...</p>
+        </div>
+
+        <!-- SUCCESS -->
+        <div id="success-view" class="hidden">
+            <h2>✅ Order Successful</h2>
+            <p>Thank you for your order!</p>
+        </div>
+
+    </div>
+</div>
+
+
+<script src="js/script.js"></script>
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>CBQ Shop</h3>
+            <p>Your trusted online store. Cheap Price, but Quality Products.</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: shinryuknshi@gmail.com</p>
+            <p>Phone: 0994 964 9207</p>
+        </div>
+        <div class="footer-section">
+            <h4>Project by:</h4>
+            <p>Rafael Abaigar</p>
+            <p>Archie Avendano Ubas</p>
+            <p>Ashley Prado</p>
+            <p>Gleen Villas</p>
+            <p>Jediel Rosh Salatan</p>
+            <p>Kyle Darren Davella</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 CBQ. All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>
+
